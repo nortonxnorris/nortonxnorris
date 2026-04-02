@@ -15,7 +15,7 @@
 
 - **Microsoft Foundry** - Learning and building in Microsoft Foundry (previously Azure AI Foundry) <https://ai.azure.com>
 - **Blog** - Sharing content on Security and Compliance for AI
-- **Study List** - 🌱 I’m currently studying for the AZ-102: Microsoft Certified: Azure AI Engineer Associate Certificate
+- **Study List** - 🌱 I’m currently studying for the AZ-500
 ---
 
 ### ⚡Philosophy
