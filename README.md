@@ -1,12 +1,12 @@
 ## Hi, I'm Norton 👋
 
-🛡️ **Security, Identity and AI**  @ ![Microsoft](https://img.shields.io/badge/Microsoft-green?logo=Microsoft)
+🛡️ **Microsoft Purview & AI Data Security**  @ ![Microsoft](https://img.shields.io/badge/Microsoft-green?logo=Microsoft)
 ---
 📍 **Chicago** 
 
 ## 🔭 whoami
-- 💼💻 Sr. Consultant | ☁️🛡️ Security, Identity & AI | 🎓 11x Microsoft Certified
-- 🎓 Previously GIAC Certified: GCIH, GPEN, GSEC, GSIF
+- 💼💻 Sr. Consultant | ☁️🛡️ Microsoft Purview & AI Data Security | 🎓 11x Microsoft Certified
+- 🎓 Previously GIAC Certified: GCIH, GPEN, GSEC, GISF
 - 🔭 Helping customers strengthen data protection (**Purview**), prepare for Copilot and AI (**DSPM**), streamline identity security (**Entra ID & Conditional Access**), and elevate their email, endpoint and cloud security (**Defender XDR**)
 - Mission: Empowering our customers to achieve more, and in **Becoming Frontier**
 ---
@@ -15,7 +15,7 @@
 
 - **Microsoft Foundry** - Learning and building in Microsoft Foundry (previously Azure AI Foundry) <https://ai.azure.com>
 - **Blog** - Sharing content on Security and Compliance for AI
-- **Study List** - 🌱 I’m currently studying for the AZ-500
+- **Study List** - 🌱 I’m currently studying for the SC-500
 ---
 
 ### ⚡Philosophy
